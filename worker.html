@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Worker</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="night-toggle" onclick="toggleNight()">🌙</div>
+
+<div class="container">
+  <button onclick="history.back()">← Back</button>
+  <h2 id="wName"></h2>
+
+  <div class="card">
+    <h4>Attendance (Today)</h4>
+    <div id="attendanceBox"></div>
+    <button class="save" onclick="saveAttendance()">Save Attendance</button>
+  </div>
+
+  <div class="card">
+  <h3>💰 Payment</h3>
+
+  <label>Aaj paisa diya?</label>
+  <select id="paidToday" onchange="togglePayment()">
+    <option value="no">❌ Nahi diya</option>
+    <option value="yes">✅ Haan diya</option>
+  </select>
+
+  <div id="paymentDetails" style="display:none">
+    <label>Kitna paisa</label>
+    <input type="number" id="payAmount" placeholder="₹ Amount">
+
+    <label>Kyun paisa diya? (optional)</label>
+    <textarea id="payReason" placeholder="Reason (optional)"></textarea>
+  </div>
+
+  <button class="save" onclick="savePayment()">Save Payment</button>
+</div>
+
+<div class="bottom-nav">
+  <button onclick="go('home.html')">🏠<br>Home</button>
+  <button onclick="go('workers.html')">👥<br>Workers</button>
+  <button onclick="go('history.html')">📅<br>History</button>
+  <button onclick="go('notes.html')">📝<br>Notes</button>
+</div>
+
+<script>
+function go(p){ location.href=p }
+</script>
+<script src="js/storage.js"></script>
+<script src="js/worker.js"></script>
+</body>
+</html>

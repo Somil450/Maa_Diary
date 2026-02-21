@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Worker</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h2 class="center">Nayi Worker Add Karo</h2>
+
+  <p class="label">Konsa Worker hai?</p>
+
+  <div class="type-grid">
+    <div class="type-card active" data-type="maid">👩‍🍳<br>Maid / Cook</div>
+    <div class="type-card" data-type="milk">🥛<br>Milkman</div>
+    <div class="type-card" data-type="cleaner">🧹<br>Cleaner</div>
+    <div class="type-card" data-type="other">👤<br>Other</div>
+  </div>
+
+  <label>Worker ka naam</label>
+  <input id="name" placeholder="E.g. Radha, Lakshmi">
+
+  <label>Kaam kab se shuru hua?</label>
+  <input id="startDate" type="date">
+
+  <label>Monthly salary kitni hai?</label>
+  <input id="salary" type="number" placeholder="₹ e.g. 5000">
+
+</div>
+
+<!-- Bottom Action Bar -->
+<div class="bottom-bar two">
+  <button class="cancel-btn" onclick="history.back()">Cancel</button>
+  <button class="add-btn" id="saveWorker">Add Karo</button>
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/add-worker.js"></script>
+<div class="bottom-nav">
+  <button onclick="go('home.html')">🏠<br>Home</button>
+  <button onclick="go('workers.html')">👥<br>Workers</button>
+  <button onclick="go('history.html')">📅<br>History</button>
+  <button onclick="go('notes.html')">📝<br>Notes</button>
+</div>
+
+<script>
+function go(p){ location.href=p }
+</script>
+</body>
+</html>

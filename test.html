@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Storage Test</title>
+</head>
+<body>
+
+<h2>LocalStorage Test</h2>
+
+<input id="name" placeholder="Enter name">
+<button onclick="save()">Save</button>
+<button onclick="load()">Load</button>
+
+<pre id="out"></pre>
+
+<script>
+function save() {
+  const name = document.getElementById("name").value;
+  localStorage.setItem("test_name", name);
+  alert("Saved");
+}
+
+function load() {
+  const v = localStorage.getItem("test_name");
+  document.getElementById("out").innerText = v;
+}
+</script>
+
+</body>
+</html>

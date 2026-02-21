@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maa Notes</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="night-toggle" onclick="toggleNight()">🌙</div>
+
+<div class="container">
+
+  <div class="card center">
+    <h2>📝 Maa Notes</h2>
+    <p>Jo bhi yaad rakhna ho</p>
+  </div>
+
+  <div class="card">
+    <textarea id="noteInput" placeholder="Aaj ka note..."></textarea>
+    <button class="save" onclick="addNote()">💾 Save Note</button>
+  </div>
+
+  <div id="notesList"></div>
+
+</div>
+
+<div class="bottom-nav">
+  <button onclick="go('index4.html')">🏠<br>Home</button>
+  <button onclick="go('workers.html')">👥<br>Workers</button>
+  <button onclick="go('history.html')">📅<br>History</button>
+  <button class="active">📝<br>Notes</button>
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/notes.js"></script>
+<script>
+function go(p){ location.href = p }
+</script>
+
+</body>
+</html>

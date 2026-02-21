@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monthly Summary</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="night-toggle" onclick="toggleNight()">🌙</div>
+
+  <div class="container">
+
+    <!-- Header -->
+    <div class="card center">
+      <h2>📊 Monthly Summary</h2>
+      <p>Is mahine ka poora hisaab</p>
+    </div>
+
+    <!-- Summary List (JS fills this) -->
+    <div id="summaryList"></div>
+
+  </div>
+
+  <!-- Bottom App Navigation -->
+  <div class="bottom-nav">
+    <button onclick="go('home.html')">🏠<br>Home</button>
+    <button onclick="go('workers.html')">👥<br>Workers</button>
+    <button onclick="go('history.html')">📅<br>History</button>
+    <button onclick="go('notes.html')">📝<br>Notes</button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/storage.js"></script>
+  <script src="js/monthly.js"></script>
+
+  <script>
+    function go(page){
+      location.href = page;
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Workers</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="night-toggle" onclick="toggleNight()">🌙</div>
+
+<div class="container">
+
+  <div class="card center">
+    <h2>👥 Workers</h2>
+    <p>Sabhi kaam walon ka record</p>
+  </div>
+
+  <!-- ADD WORKER -->
+  <div class="card">
+    <h3>➕ Add New Worker</h3>
+
+    <input id="wName" placeholder="Worker name">
+
+    <select id="wType">
+      <option value="">Select type</option>
+      <option value="maid">Maid / Cook</option>
+      <option value="cleaner">Cleaner</option>
+      <option value="milk">Milkman</option>
+      <option value="other">Other</option>
+    </select>
+
+    <input id="wSalary" type="number" placeholder="Monthly salary">
+
+    <input id="wStart" type="date">
+
+    <button class="save" onclick="addWorker()">➕ Add Worker</button>
+  </div>
+
+  <!-- EXISTING -->
+  <div id="workerList"></div>
+
+</div>
+
+<div class="bottom-nav">
+  <button onclick="go('index4.html')">🏠<br>Home</button>
+  <button class="active">👥<br>Workers</button>
+  <button onclick="go('history.html')">📅<br>History</button>
+  <button onclick="go('notes.html')">📝<br>Notes</button>
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/workers.js"></script>
+<script>
+function go(p){ location.href = p }
+</script>
+
+</body>
+</html>

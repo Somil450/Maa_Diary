@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaaDiary</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#e09b6b">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ❤️ INTRO SCREEN -->
+<div id="intro" class="intro">
+  <div id="heart" class="heart">❤️</div>
+  <div class="love-text">Love you Maa</div>
+</div>
+
+<!-- 🌈 BACKGROUND -->
+<div class="home-bg">
+  <span></span><span></span><span></span>
+</div>
+
+<!-- 🏠 HOME SCREEN -->
+<div id="home" class="home-screen hidden">
+  <div class="home-card">
+    <h1>🌸 Jai Jinendra Maa 🙏</h1>
+    <p>Aapke ghar ka digital sahara MaaDiary</p>
+  </div>
+
+  <div class="quote-card">
+    <p id="quoteText"></p>
+  </div>
+</div>
+
+<!-- 🌙 / 👁️ TOGGLES -->
+<div class="night-toggle" onclick="toggleNight()">🌙</div>
+<div class="eye-toggle" onclick="toggleEyeComfort()">👁️</div>
+
+<!-- 🔽 BOTTOM NAV -->
+<nav class="bottom-nav">
+  <button class="active" onclick="go('index4.html')">🏠</button>
+  <button onclick="go('workers.html')">👥</button>
+  <button onclick="go('history.html')">📅</button>
+  <button onclick="go('notes.html')">📝</button>
+</nav>
+
+<script src="js/storage.js"></script>
+<script src="js/home.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}
+</script>
+
+
+</body>
+</html>
